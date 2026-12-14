@@ -15,7 +15,7 @@
   <path stroke="#95a8a9" d="M16 0V320M36 63H232M36 241H232"/>
   <text x="36" y="43" class="paper label">政策监测   /   虚构样例</text>
   <text x="30" y="166" class="paper week">W46</text>
-  <text x="37" y="210" class="paper mono">2026 年 11 月 9–15 日</text>
+  <text x="37" y="210" class="paper mono">2026年11月9–15日</text>
   <g stroke="#faf6eb" stroke-width="2">
     <path d="M37 264v24m27-24v12m28-12v12m28-12v24m28-24v12m28-12v12m28-12v12m27-12v24"/>
     <path stroke-width="5" d="M120 264v24"/>
