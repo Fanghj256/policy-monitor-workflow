@@ -1,12 +1,12 @@
 [中文](README.md) · **English**
 
+![Policy Monitor Workflow · Archive original HTML, log diffs, draft periodic reports, human sign-off](assets/readme/hero-en.webp)
+
 # Policy Monitor Workflow
 
 Turn public notices into daily, weekly and monthly report drafts. Trace a deadline in a weekly report back to the index, change log and original HTML. **People decide what applies, check the facts and sign off.**
 
 `Python 3.10+` · `Offline demo · no dependencies` · `JSON / CSV / Markdown`
-
-![Fictional week 46 example. A smart factory notice goes from HTML snapshot to change log to weekly draft. A reviewer checks the 17:00 cutoff before sign-off.](assets/readme/hero-en.svg)
 
 ## Run the offline demo
 
