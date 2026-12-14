@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="348" viewBox="0 0 1000 348" xml:lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Automated stages and the human sign-off boundary</title>
+  <desc id="desc">Sources, raw snapshots, index and diffs, then report drafts. Workbench export is optional. People verify the source, assess relevance and sign off.</desc>
+  <style>
+    text { fill: #192f39; font: 19px Arial, "PingFang SC", "Microsoft YaHei", sans-serif }
+    .file { font: 18px Consolas, "Liberation Mono", monospace }
+    .head { font: bold 25px Georgia, "Times New Roman", "Songti SC", SimSun, serif }
+    .rail { font-size: 17px; font-weight: bold; letter-spacing: 1px; fill: #faf6eb }
+    .review { fill: #a13424; font-weight: bold }
+  </style>
+  <rect width="1000" height="348" fill="#faf6eb"/>
+  <path fill="#192f39" d="M0 0H1000V54H0Z"/>
+  <text x="32" y="34" class="rail">AUTOMATED STAGES   /   FILES</text>
+  <text x="968" y="34" text-anchor="end" class="rail file">run_pipeline.py</text>
+  <path stroke="#bdbbad" d="M258 77V198M502 77V198M746 77V198"/>
+  <path stroke="#192f39" stroke-width="2" fill="none" d="M69 88H232l-7-6m7 6-7 6M313 88H476l-7-6m7 6-7 6M557 88H720l-7-6m7 6-7 6M801 88H968v177m-5-6 5 6 5-6"/>
+  <g transform="translate(32 0)">
+    <text y="94" class="file">01</text>
+    <text y="131" class="head">Sources</text>
+    <text y="163" class="file">HTML / JSON / RSS</text>
+    <text y="190" class="file">or local HTML</text>
+  </g>
+  <g transform="translate(276 0)">
+    <text y="94" class="file">02</text>
+    <text y="131" class="head">Raw snapshots</text>
+    <text y="163" class="file">raw.json</text>
+    <text y="190" class="file">health.csv</text>
+  </g>
+  <g transform="translate(520 0)">
+    <text y="94" class="file">03</text>
+    <text y="131" class="head">Index &amp; diffs</text>
+    <text y="163" class="file">index.json</text>
+    <text y="190" class="file">changes.csv</text>
+  </g>
+  <g transform="translate(764 0)">
+    <text y="94" class="file">04</text>
+    <text y="131" class="head">Report drafts</text>
+    <text y="163" class="file">Daily to monthly</text>
+    <text y="190" class="file">Markdown</text>
+  </g>
+  <path stroke="#536970" stroke-width="1.6" stroke-dasharray="5 5" fill="none" d="M526 202V212M768 202V212H199V235H227"/>
+  <path fill="#192f39" d="M32 230h10v10H32z"/>
+  <text x="56" y="241">Optional export</text>
+  <text x="240" y="241" class="file">export_workbench.py</text>
+  <path stroke="#536970" stroke-width="1.6" fill="none" d="M220 229l7 6-7 6M458 235H555l-7-6m7 6-7 6"/>
+
+  <text x="570" y="241" class="file">agent-workbench-template</text>
+  <path stroke="#a13424" stroke-width="2" d="M0 273H1000M0 278H1000"/>
+  <text x="32" y="321" class="head review">Human review &amp; sign-off</text>
+  <text x="968" y="320" text-anchor="end">Verify the source   /   Assess relevance   /   Approve wording</text>
+</svg>

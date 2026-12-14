@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" xml:lang="zh" role="img" aria-labelledby="title desc">
+  <title id="title">第 46 周档案 · 智能工厂申报通知</title>
+  <desc id="desc">虚构样例。用条目编号串联 HTML 快照、变更记录和周报草稿，签发前由人核对截止时间。</desc>
+  <style>
+    text { fill: #192f39; font: 19px Arial, "PingFang SC", "Microsoft YaHei", sans-serif }
+    .mono { font-family: Consolas, "Liberation Mono", monospace }
+    .display { font: bold 39px Georgia, "Times New Roman", "Songti SC", SimSun, serif }
+    .week { font: 100px Georgia, "Times New Roman", serif; letter-spacing: -5px }
+    .paper { fill: #faf6eb }
+    .label { font-weight: bold; font-size: 16px; letter-spacing: 2px }
+    .red { fill: #a13424; font-weight: bold }
+  </style>
+  <rect width="1000" height="320" fill="#faf6eb"/>
+  <path fill="#192f39" d="M0 0H260V320H0Z"/>
+  <path stroke="#95a8a9" d="M16 0V320M36 63H232M36 241H232"/>
+  <text x="36" y="43" class="paper label">政策监测   /   虚构样例</text>
+  <text x="30" y="166" class="paper week">W46</text>
+  <text x="37" y="210" class="paper mono">2026 年 11 月 9–15 日</text>
+  <g stroke="#faf6eb" stroke-width="2">
+    <path d="M37 264v24m27-24v12m28-12v12m28-12v24m28-24v12m28-12v12m28-12v12m27-12v24"/>
+    <path stroke-width="5" d="M120 264v24"/>
+  </g>
+  <text x="296" y="43" class="label">周报草稿   /   信号 04</text>
+  <text x="964" y="43" text-anchor="end" class="mono">doc_id  CITY-2026-57699d4f</text>
+  <path stroke="#192f39" stroke-width="2" d="M296 63H964"/>
+  <text x="294" y="113" class="display">智能工厂梯度培育申报通知</text>
+  <path stroke="#bdbbad" d="M296 135H964M296 176H964M296 217H964M296 258H964"/>
+  <path stroke="#54656a" fill="none" d="M306 156V237l-5-6m5 6 5-6"/>
+  <g fill="#192f39">
+    <circle cx="306" cy="156" r="4"/><circle cx="306" cy="197" r="4"/>
+  </g>
+  <text x="326" y="163">原始快照</text>
+  <text x="326" y="204">变更记录</text>
+  <text x="326" y="245">周报草稿</text>
+  <g text-anchor="end">
+    <text x="964" y="163" class="mono">demo-economy-bureau.html</text>
+    <text x="964" y="204" class="mono">changes.csv  /  added</text>
+    <text x="964" y="245" class="mono">2026-W46.md  /  2026-12-05</text>
+  </g>
+  <path stroke="#a13424" stroke-width="4" d="M297 277v23m7-23v23"/>
+  <text x="326" y="295" class="red">待人工核校与签发</text>
+  <text x="964" y="295" class="red" text-anchor="end">核对线上提交时限  ·  17:00 前</text>
+</svg>
